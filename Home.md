@@ -89,7 +89,7 @@ Lars: co-responsible for the design of the new model and creating the results;
 Toine:  co-responsible for the design of the new model and creating the results;
 Clemente: responsible for running the original code, doing the reproducibility review and writing the blog; 
 
-References
+**References**
 Patrick Schwab,  Lorenz Linhardt,  Stefan Bauer, Joachim M. Buhmann, Walter Karlen. 2019. " The Thirty-Fourth AAAI Conference on Artificial Intelligence https://arxiv.org/abs/1902.00981
 Zachary C. Lipton,  Jacob Steinhardt. 2018. “Troubling Trends in Machine Learning Scholarship”. https://arxiv.org/abs/1807.03341v2
 
